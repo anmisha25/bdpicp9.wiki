@@ -7,6 +7,8 @@ Welcome to the bdpicp9 wiki!
 ![](https://github.com/anmisha25/bdpicp9/blob/master/icp9ss6.PNG)
 ![](https://github.com/anmisha25/bdpicp9/blob/master/icp9ss7.PNG)
 ![](https://github.com/anmisha25/bdpicp9/blob/master/icp9ss8.PNG)
+![](https://github.com/anmisha25/bdpicp9/blob/master/icp9ss9.PNG)
+
 
 
 
